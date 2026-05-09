@@ -4,28 +4,40 @@
 
 ### Introduction
 
-This page demonstrates right sidebar navigation.
+This page demonstrates automatic right sidebar navigation in GitBook.
 
-### Benefits
+### How Right Sidebar Works
 
-Headings automatically create navigation.
+GitBook automatically detects headings inside pages.
 
 #### Nested Heading Example
 
-GitBook detects headings automatically.
+Subheadings appear in the right-side navigation panel.
+
+### Benefits
+
+Right sidebar navigation improves readability and quick navigation.
+
+#### Better User Experience
+
+Users can jump directly to important sections.
+
+#### Organized Documentation
+
+Large pages become easier to manage.
 
 ### Best Practices
 
-Use proper heading hierarchy.
+Use proper heading hierarchy consistently.
 
 #### H1 Heading
 
-Main title of the page.
+Used for page titles.
 
 #### H2 Heading
 
-Major section heading.
+Used for major sections.
 
 #### H3 Heading
 
-Subsection heading.
+Used for subsections.

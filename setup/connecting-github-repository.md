@@ -2,26 +2,28 @@
 
 ## Connecting GitHub Repository
 
-### Step 1
+### Create Repository
 
-Open GitHub website.
+Create a new repository on GitHub.
 
-### Step 2
+### Add Documentation Files
 
-Create a new repository.
+Upload Markdown documentation files into the repository.
 
-### Step 3
+### Import Repository
 
-Open GitBook.
+Use GitBook import feature to connect the repository.
 
-### Step 4
+### Authorization
 
-Import the GitHub repository into GitBook.
+Allow GitBook access to GitHub repositories.
 
-### Step 5
+### Automatic Synchronization
 
-Allow GitBook authorization.
+GitBook automatically syncs updates from GitHub.
 
-### Step 6
+### Advantages
 
-GitBook automatically syncs documentation files.
+* Version control
+* Team collaboration
+* Easy documentation updates

@@ -4,16 +4,20 @@
 
 ### Clear Titles
 
-Use meaningful names for pages.
+Use meaningful and descriptive page names.
 
 ### Nested Sections
 
-Group related pages together.
+Group related content under parent pages.
 
-### Proper Headings
+### Proper Heading Structure
 
-Use H1, H2, and H3 headings correctly.
+Use H1, H2, and H3 headings consistently.
 
 ### Consistency
 
-Maintain similar formatting across all pages.
+Maintain the same formatting style across all pages.
+
+### User Experience
+
+Good navigation helps users find information quickly.

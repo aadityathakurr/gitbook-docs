@@ -2,18 +2,24 @@
 
 ## Publish Documentation
 
-### Step 1
+### Step 1: Open Share Menu
 
-Open Share settings.
+Click the Share button in GitBook.
 
-### Step 2
+### Step 2: Enable Public Access
 
-Enable Public Access.
+Allow the documentation to be viewed publicly.
 
-### Step 3
+### Step 3: Generate Public URL
 
-Generate public GitBook URL.
+GitBook automatically creates a public website URL.
 
-### Step 4
+### Step 4: Share Documentation
 
-Share the documentation link publicly.
+Share the generated URL with users or instructors.
+
+### Benefits
+
+* Easy access
+* Online hosting
+* Professional presentation
